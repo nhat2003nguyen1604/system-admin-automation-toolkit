@@ -1,0 +1,4 @@
+Username,FullName,Department,OU
+jdoe,John Doe,IT,"OU=Employees,DC=yourdomain,DC=local"
+asmith,Anna Smith,Marketing,"OU=Employees,DC=yourdomain,DC=local"
+bwayne,Bruce Wayne,IT,"OU=Admins,DC=yourdomain,DC=local"

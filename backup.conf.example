@@ -1,0 +1,19 @@
+# backup.conf.example
+# Copy this file to backup.conf and edit the values below.
+# cp backup.conf.example backup.conf
+
+# Directory you want to back up
+SOURCE_DIR="/home/user/documents"
+
+# Where backup archives will be stored
+BACKUP_DIR="/home/user/backups"
+
+# How many days of backups to keep before auto-deleting
+DAYS_TO_KEEP=7
+
+# Path to the log file
+LOG_FILE="/home/user/backups/backup.log"
+
+# Optional: email to notify on success/failure (requires 'mail' command/postfix configured)
+# Leave blank to disable email notifications
+NOTIFY_EMAIL=""
